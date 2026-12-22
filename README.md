@@ -1,3 +1,3 @@
-# next-start
+# next-dashboard-project
 
-A repo where I have documented how I get started with NEXT.js
+A Tutorial project by vercel where I built finance dashboard using Next.js
